@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#dropzone {
+  border: 2px dashed #888;
+  padding: 40px;
+  background: #fff;
+  margin: 20px auto;
+  max-width: 400px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+#dropzone.hover {
+  background: #e0f7fa;
+  border-color: #00acc1;
+}
+
+#preview-container {
+  margin-top: 20px;
+}
+
+#preview {
+  max-width: 400px;
+  max-height: 300px;
+  border: 1px solid #ccc;
+}
